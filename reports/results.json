@@ -1,0 +1,974 @@
+{
+  "subsets": {
+    "FD001": {
+      "n_train_units": 100,
+      "n_test_units": 100,
+      "n_regimes": 1,
+      "sensors_kept": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "n_features": 198,
+      "hi_monotonicity_valid": 0.42371841676016475,
+      "hi_fail_level": -0.02572406714600367,
+      "best_model_valid": "ensemble (LGBM + meilleur réseau)",
+      "best_dl": "GRU",
+      "interval_80_coverage_valid": 0.8750294741806178,
+      "interval_80_coverage_test": 0.87,
+      "mean_interval_width_test": 64.76915218325365,
+      "oof_policy_model": {
+        "rmse": 11.959547972678495,
+        "mae": 8.40065161350029,
+        "nasa_score": 51807.886849555434,
+        "bias": -0.14953353192442878,
+        "late_share": 0.47292908729581695,
+        "n": 20631
+      },
+      "models": {
+        "ridge": {
+          "fit_s": 1.3
+        },
+        "random_forest": {
+          "fit_s": 52.9
+        },
+        "gradient_boosting": {
+          "fit_s": 127.1
+        },
+        "xgboost": {
+          "fit_s": 48.5
+        },
+        "lightgbm (Optuna)": {
+          "best_cv_rmse": 12.795175152426685,
+          "params": {
+            "n_estimators": 800,
+            "learning_rate": 0.014269611111650343,
+            "num_leaves": 8,
+            "min_child_samples": 69,
+            "subsample": 0.7586669416304128,
+            "colsample_bytree": 0.4961768344303149,
+            "reg_lambda": 0.011403996439971694
+          }
+        },
+        "LSTM": {
+          "epochs": 28,
+          "best_valid_rmse": 13.673872141916389,
+          "n_params": 55873,
+          "fit_s": 48.8
+        },
+        "GRU": {
+          "epochs": 33,
+          "best_valid_rmse": 13.532264736569315,
+          "n_params": 42433,
+          "fit_s": 81.3
+        },
+        "TCN": {
+          "epochs": 23,
+          "best_valid_rmse": 16.981450407354412,
+          "n_params": 37633,
+          "fit_s": 44.6
+        },
+        "TRANSFORMER": {
+          "epochs": 19,
+          "best_valid_rmse": 14.72141643624087,
+          "n_params": 18561,
+          "fit_s": 51.5
+        }
+      }
+    },
+    "FD002": {
+      "n_train_units": 260,
+      "n_test_units": 259,
+      "n_regimes": 6,
+      "sensors_kept": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "n_features": 232,
+      "hi_monotonicity_valid": 0.36256784953511184,
+      "hi_fail_level": -0.019954551107081466,
+      "best_model_valid": "gradient_boosting",
+      "best_dl": "LSTM",
+      "interval_80_coverage_valid": 0.8741590069174642,
+      "interval_80_coverage_test": 0.915057915057915,
+      "mean_interval_width_test": 67.74755882209129,
+      "oof_policy_model": {
+        "rmse": 13.531420698515559,
+        "mae": 9.41105083857447,
+        "nasa_score": 185734.15342788643,
+        "bias": -0.1660128405954757,
+        "late_share": 0.4628620324038766,
+        "n": 53759
+      },
+      "models": {
+        "ridge": {
+          "fit_s": 1.6
+        },
+        "random_forest": {
+          "fit_s": 120.5
+        },
+        "gradient_boosting": {
+          "fit_s": 6.8
+        },
+        "xgboost": {
+          "fit_s": 6.2
+        },
+        "lightgbm (Optuna)": {
+          "best_cv_rmse": 13.96593283791581,
+          "params": {
+            "n_estimators": 400,
+            "learning_rate": 0.023772297895387314,
+            "num_leaves": 12,
+            "min_child_samples": 57,
+            "subsample": 0.8470666468350699,
+            "colsample_bytree": 0.6760688850762094,
+            "reg_lambda": 3.520013029649074
+          }
+        },
+        "LSTM": {
+          "epochs": 18,
+          "best_valid_rmse": 16.21290498019898,
+          "n_params": 57921,
+          "fit_s": 50.2
+        },
+        "GRU": {
+          "epochs": 14,
+          "best_valid_rmse": 16.254443401620847,
+          "n_params": 43969,
+          "fit_s": 72.7
+        },
+        "TCN": {
+          "epochs": 18,
+          "best_valid_rmse": 16.762918773042838,
+          "n_params": 39169,
+          "fit_s": 80.2
+        },
+        "TRANSFORMER": {
+          "epochs": 14,
+          "best_valid_rmse": 16.92222495308273,
+          "n_params": 18529,
+          "fit_s": 66.1
+        }
+      }
+    },
+    "FD003": {
+      "n_train_units": 100,
+      "n_test_units": 100,
+      "n_regimes": 1,
+      "sensors_kept": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "n_features": 212,
+      "hi_monotonicity_valid": 0.35188616017604313,
+      "hi_fail_level": -0.02846567609315257,
+      "best_model_valid": "gradient_boosting",
+      "best_dl": "LSTM",
+      "interval_80_coverage_valid": 0.8935213570406704,
+      "interval_80_coverage_test": 0.79,
+      "mean_interval_width_test": 60.90826429309427,
+      "oof_policy_model": {
+        "rmse": 10.633481773208036,
+        "mae": 6.717501721876444,
+        "nasa_score": 45606.07597279822,
+        "bias": -0.29986852727685515,
+        "late_share": 0.47568770226537216,
+        "n": 24720
+      },
+      "models": {
+        "ridge": {
+          "fit_s": 0.5
+        },
+        "random_forest": {
+          "fit_s": 46.4
+        },
+        "gradient_boosting": {
+          "fit_s": 4.7
+        },
+        "xgboost": {
+          "fit_s": 3.5
+        },
+        "lightgbm (Optuna)": {
+          "best_cv_rmse": 11.01571809537971,
+          "params": {
+            "n_estimators": 600,
+            "learning_rate": 0.021520599897235395,
+            "num_leaves": 8,
+            "min_child_samples": 20,
+            "subsample": 0.6570588772587167,
+            "colsample_bytree": 0.6161176512140644,
+            "reg_lambda": 0.016353744769453477
+          }
+        },
+        "LSTM": {
+          "epochs": 35,
+          "best_valid_rmse": 11.854247095262963,
+          "n_params": 56129,
+          "fit_s": 58.2
+        },
+        "GRU": {
+          "epochs": 36,
+          "best_valid_rmse": 11.867222158304173,
+          "n_params": 42625,
+          "fit_s": 100.3
+        },
+        "TCN": {
+          "epochs": 29,
+          "best_valid_rmse": 14.84692427456244,
+          "n_params": 37825,
+          "fit_s": 67.2
+        },
+        "TRANSFORMER": {
+          "epochs": 19,
+          "best_valid_rmse": 13.97800806673634,
+          "n_params": 18593,
+          "fit_s": 59.8
+        }
+      }
+    },
+    "FD004": {
+      "n_train_units": 249,
+      "n_test_units": 248,
+      "n_regimes": 6,
+      "sensors_kept": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "n_features": 232,
+      "hi_monotonicity_valid": 0.29936011855922706,
+      "hi_fail_level": -0.014997559917704972,
+      "best_model_valid": "lightgbm (Optuna)",
+      "best_dl": "GRU",
+      "interval_80_coverage_valid": 0.8144108411832754,
+      "interval_80_coverage_test": 0.7862903225806451,
+      "mean_interval_width_test": 58.539689202017584,
+      "oof_policy_model": {
+        "rmse": 13.001714051470133,
+        "mae": 8.0770759986608,
+        "nasa_score": 428132.4795101164,
+        "bias": -0.3708357715473037,
+        "late_share": 0.4229783343401525,
+        "n": 61249
+      },
+      "models": {
+        "ridge": {
+          "fit_s": 1.6
+        },
+        "random_forest": {
+          "fit_s": 155.6
+        },
+        "gradient_boosting": {
+          "fit_s": 6.3
+        },
+        "xgboost": {
+          "fit_s": 6.2
+        },
+        "lightgbm (Optuna)": {
+          "best_cv_rmse": 13.550337172863713,
+          "params": {
+            "n_estimators": 600,
+            "learning_rate": 0.01565878208497724,
+            "num_leaves": 36,
+            "min_child_samples": 11,
+            "subsample": 0.6821459499172456,
+            "colsample_bytree": 0.8473972162868939,
+            "reg_lambda": 0.9105097558846821
+          }
+        },
+        "LSTM": {
+          "epochs": 22,
+          "best_valid_rmse": 17.885919938960285,
+          "n_params": 57921,
+          "fit_s": 54.2
+        },
+        "GRU": {
+          "epochs": 15,
+          "best_valid_rmse": 17.18140071916274,
+          "n_params": 43969,
+          "fit_s": 69.6
+        },
+        "TCN": {
+          "epochs": 22,
+          "best_valid_rmse": 18.29014833999073,
+          "n_params": 39169,
+          "fit_s": 100.3
+        },
+        "TRANSFORMER": {
+          "epochs": 18,
+          "best_valid_rmse": 18.324299257286995,
+          "n_params": 18465,
+          "fit_s": 92.7
+        }
+      }
+    }
+  },
+  "model_comparison": [
+    {
+      "subset": "FD001",
+      "model": "règle de dégradation (HI)",
+      "valid_rmse": 32.3,
+      "test_rmse": 34.832,
+      "test_mae": 28.579,
+      "test_nasa_score": 14403.621,
+      "test_rmse_capped_truth": 34.631
+    },
+    {
+      "subset": "FD001",
+      "model": "ridge",
+      "valid_rmse": 16.55,
+      "test_rmse": 16.872,
+      "test_mae": 13.527,
+      "test_nasa_score": 420.08,
+      "test_rmse_capped_truth": 15.667
+    },
+    {
+      "subset": "FD001",
+      "model": "random_forest",
+      "valid_rmse": 12.407,
+      "test_rmse": 14.349,
+      "test_mae": 10.715,
+      "test_nasa_score": 291.397,
+      "test_rmse_capped_truth": 12.985
+    },
+    {
+      "subset": "FD001",
+      "model": "gradient_boosting",
+      "valid_rmse": 12.09,
+      "test_rmse": 14.015,
+      "test_mae": 10.197,
+      "test_nasa_score": 284.509,
+      "test_rmse_capped_truth": 12.671
+    },
+    {
+      "subset": "FD001",
+      "model": "xgboost",
+      "valid_rmse": 12.081,
+      "test_rmse": 13.728,
+      "test_mae": 9.95,
+      "test_nasa_score": 274.047,
+      "test_rmse_capped_truth": 12.481
+    },
+    {
+      "subset": "FD001",
+      "model": "lightgbm (Optuna)",
+      "valid_rmse": 12.144,
+      "test_rmse": 14.132,
+      "test_mae": 10.133,
+      "test_nasa_score": 295.327,
+      "test_rmse_capped_truth": 12.863
+    },
+    {
+      "subset": "FD001",
+      "model": "LSTM",
+      "valid_rmse": 12.914,
+      "test_rmse": 15.727,
+      "test_mae": 11.715,
+      "test_nasa_score": 462.379,
+      "test_rmse_capped_truth": 14.476
+    },
+    {
+      "subset": "FD001",
+      "model": "GRU",
+      "valid_rmse": 12.785,
+      "test_rmse": 15.394,
+      "test_mae": 11.576,
+      "test_nasa_score": 451.97,
+      "test_rmse_capped_truth": 14.268
+    },
+    {
+      "subset": "FD001",
+      "model": "TCN",
+      "valid_rmse": 15.941,
+      "test_rmse": 17.79,
+      "test_mae": 13.378,
+      "test_nasa_score": 594.703,
+      "test_rmse_capped_truth": 16.577
+    },
+    {
+      "subset": "FD001",
+      "model": "TRANSFORMER",
+      "valid_rmse": 13.871,
+      "test_rmse": 17.073,
+      "test_mae": 13.501,
+      "test_nasa_score": 444.545,
+      "test_rmse_capped_truth": 15.9
+    },
+    {
+      "subset": "FD001",
+      "model": "ensemble (LGBM + meilleur réseau)",
+      "valid_rmse": 11.794,
+      "test_rmse": 14.06,
+      "test_mae": 10.149,
+      "test_nasa_score": 302.952,
+      "test_rmse_capped_truth": 12.8
+    },
+    {
+      "subset": "FD002",
+      "model": "règle de dégradation (HI)",
+      "valid_rmse": 32.402,
+      "test_rmse": 36.976,
+      "test_mae": 30.959,
+      "test_nasa_score": 33115.584,
+      "test_rmse_capped_truth": 32.121
+    },
+    {
+      "subset": "FD002",
+      "model": "ridge",
+      "valid_rmse": 15.557,
+      "test_rmse": 28.561,
+      "test_mae": 20.375,
+      "test_nasa_score": 10501.803,
+      "test_rmse_capped_truth": 16.441
+    },
+    {
+      "subset": "FD002",
+      "model": "random_forest",
+      "valid_rmse": 13.021,
+      "test_rmse": 26.059,
+      "test_mae": 17.27,
+      "test_nasa_score": 7209.839,
+      "test_rmse_capped_truth": 13.402
+    },
+    {
+      "subset": "FD002",
+      "model": "gradient_boosting",
+      "valid_rmse": 12.433,
+      "test_rmse": 25.724,
+      "test_mae": 17.079,
+      "test_nasa_score": 7458.387,
+      "test_rmse_capped_truth": 13.191
+    },
+    {
+      "subset": "FD002",
+      "model": "xgboost",
+      "valid_rmse": 12.568,
+      "test_rmse": 25.712,
+      "test_mae": 16.941,
+      "test_nasa_score": 7244.874,
+      "test_rmse_capped_truth": 13.105
+    },
+    {
+      "subset": "FD002",
+      "model": "lightgbm (Optuna)",
+      "valid_rmse": 12.698,
+      "test_rmse": 25.782,
+      "test_mae": 17.023,
+      "test_nasa_score": 7348.897,
+      "test_rmse_capped_truth": 13.139
+    },
+    {
+      "subset": "FD002",
+      "model": "LSTM",
+      "valid_rmse": 15.43,
+      "test_rmse": 28.342,
+      "test_mae": 19.299,
+      "test_nasa_score": 15937.783,
+      "test_rmse_capped_truth": 15.748
+    },
+    {
+      "subset": "FD002",
+      "model": "GRU",
+      "valid_rmse": 15.47,
+      "test_rmse": 28.982,
+      "test_mae": 19.624,
+      "test_nasa_score": 17859.509,
+      "test_rmse_capped_truth": 16.046
+    },
+    {
+      "subset": "FD002",
+      "model": "TCN",
+      "valid_rmse": 15.943,
+      "test_rmse": 29.468,
+      "test_mae": 19.863,
+      "test_nasa_score": 15145.137,
+      "test_rmse_capped_truth": 16.925
+    },
+    {
+      "subset": "FD002",
+      "model": "TRANSFORMER",
+      "valid_rmse": 16.101,
+      "test_rmse": 30.52,
+      "test_mae": 21.044,
+      "test_nasa_score": 23332.199,
+      "test_rmse_capped_truth": 17.713
+    },
+    {
+      "subset": "FD002",
+      "model": "ensemble (LGBM + meilleur réseau)",
+      "valid_rmse": 13.221,
+      "test_rmse": 26.535,
+      "test_mae": 17.427,
+      "test_nasa_score": 9289.225,
+      "test_rmse_capped_truth": 13.433
+    },
+    {
+      "subset": "FD003",
+      "model": "règle de dégradation (HI)",
+      "valid_rmse": 29.562,
+      "test_rmse": 38.816,
+      "test_mae": 31.419,
+      "test_nasa_score": 25774.412,
+      "test_rmse_capped_truth": 38.53
+    },
+    {
+      "subset": "FD003",
+      "model": "ridge",
+      "valid_rmse": 16.067,
+      "test_rmse": 17.953,
+      "test_mae": 14.617,
+      "test_nasa_score": 539.746,
+      "test_rmse_capped_truth": 16.233
+    },
+    {
+      "subset": "FD003",
+      "model": "random_forest",
+      "valid_rmse": 10.791,
+      "test_rmse": 15.435,
+      "test_mae": 11.323,
+      "test_nasa_score": 468.084,
+      "test_rmse_capped_truth": 13.798
+    },
+    {
+      "subset": "FD003",
+      "model": "gradient_boosting",
+      "valid_rmse": 9.578,
+      "test_rmse": 13.874,
+      "test_mae": 9.804,
+      "test_nasa_score": 331.714,
+      "test_rmse_capped_truth": 12.189
+    },
+    {
+      "subset": "FD003",
+      "model": "xgboost",
+      "valid_rmse": 9.658,
+      "test_rmse": 13.79,
+      "test_mae": 9.999,
+      "test_nasa_score": 298.207,
+      "test_rmse_capped_truth": 12.094
+    },
+    {
+      "subset": "FD003",
+      "model": "lightgbm (Optuna)",
+      "valid_rmse": 9.957,
+      "test_rmse": 13.649,
+      "test_mae": 9.886,
+      "test_nasa_score": 302.602,
+      "test_rmse_capped_truth": 11.976
+    },
+    {
+      "subset": "FD003",
+      "model": "LSTM",
+      "valid_rmse": 11.229,
+      "test_rmse": 14.526,
+      "test_mae": 10.929,
+      "test_nasa_score": 504.841,
+      "test_rmse_capped_truth": 12.91
+    },
+    {
+      "subset": "FD003",
+      "model": "GRU",
+      "valid_rmse": 11.241,
+      "test_rmse": 14.109,
+      "test_mae": 10.27,
+      "test_nasa_score": 499.135,
+      "test_rmse_capped_truth": 12.551
+    },
+    {
+      "subset": "FD003",
+      "model": "TCN",
+      "valid_rmse": 14.018,
+      "test_rmse": 19.032,
+      "test_mae": 14.517,
+      "test_nasa_score": 1197.07,
+      "test_rmse_capped_truth": 17.982
+    },
+    {
+      "subset": "FD003",
+      "model": "TRANSFORMER",
+      "valid_rmse": 13.169,
+      "test_rmse": 16.476,
+      "test_mae": 12.951,
+      "test_nasa_score": 577.51,
+      "test_rmse_capped_truth": 15.336
+    },
+    {
+      "subset": "FD003",
+      "model": "ensemble (LGBM + meilleur réseau)",
+      "valid_rmse": 9.866,
+      "test_rmse": 13.229,
+      "test_mae": 9.723,
+      "test_nasa_score": 290.913,
+      "test_rmse_capped_truth": 11.462
+    },
+    {
+      "subset": "FD004",
+      "model": "règle de dégradation (HI)",
+      "valid_rmse": 31.44,
+      "test_rmse": 37.936,
+      "test_mae": 31.878,
+      "test_nasa_score": 62167.177,
+      "test_rmse_capped_truth": 32.523
+    },
+    {
+      "subset": "FD004",
+      "model": "ridge",
+      "valid_rmse": 17.335,
+      "test_rmse": 29.763,
+      "test_mae": 22.554,
+      "test_nasa_score": 7190.588,
+      "test_rmse_capped_truth": 18.54
+    },
+    {
+      "subset": "FD004",
+      "model": "random_forest",
+      "valid_rmse": 14.182,
+      "test_rmse": 27.055,
+      "test_mae": 19.264,
+      "test_nasa_score": 5337.822,
+      "test_rmse_capped_truth": 15.101
+    },
+    {
+      "subset": "FD004",
+      "model": "gradient_boosting",
+      "valid_rmse": 13.629,
+      "test_rmse": 26.354,
+      "test_mae": 18.298,
+      "test_nasa_score": 5225.034,
+      "test_rmse_capped_truth": 14.368
+    },
+    {
+      "subset": "FD004",
+      "model": "xgboost",
+      "valid_rmse": 13.411,
+      "test_rmse": 26.364,
+      "test_mae": 18.403,
+      "test_nasa_score": 4904.778,
+      "test_rmse_capped_truth": 14.443
+    },
+    {
+      "subset": "FD004",
+      "model": "lightgbm (Optuna)",
+      "valid_rmse": 13.276,
+      "test_rmse": 26.492,
+      "test_mae": 18.405,
+      "test_nasa_score": 5220.418,
+      "test_rmse_capped_truth": 14.543
+    },
+    {
+      "subset": "FD004",
+      "model": "LSTM",
+      "valid_rmse": 17.22,
+      "test_rmse": 28.414,
+      "test_mae": 21.642,
+      "test_nasa_score": 6044.173,
+      "test_rmse_capped_truth": 17.642
+    },
+    {
+      "subset": "FD004",
+      "model": "GRU",
+      "valid_rmse": 16.542,
+      "test_rmse": 28.917,
+      "test_mae": 21.642,
+      "test_nasa_score": 6166.264,
+      "test_rmse_capped_truth": 17.772
+    },
+    {
+      "subset": "FD004",
+      "model": "TCN",
+      "valid_rmse": 17.608,
+      "test_rmse": 29.133,
+      "test_mae": 22.162,
+      "test_nasa_score": 6776.035,
+      "test_rmse_capped_truth": 18.825
+    },
+    {
+      "subset": "FD004",
+      "model": "TRANSFORMER",
+      "valid_rmse": 17.638,
+      "test_rmse": 29.028,
+      "test_mae": 21.726,
+      "test_nasa_score": 14939.003,
+      "test_rmse_capped_truth": 18.088
+    },
+    {
+      "subset": "FD004",
+      "model": "ensemble (LGBM + meilleur réseau)",
+      "valid_rmse": 14.23,
+      "test_rmse": 27.272,
+      "test_mae": 19.529,
+      "test_nasa_score": 5245.788,
+      "test_rmse_capped_truth": 15.44
+    }
+  ],
+  "policies": [
+    {
+      "subset": "FD001",
+      "policy": "corrective (jusqu'à la panne)",
+      "cost_rate": 0.0388,
+      "failure_rate": 1.0,
+      "mean_wasted_cycles": 0.0,
+      "threshold": NaN,
+      "saving_vs_fixed_age": -3.5735
+    },
+    {
+      "subset": "FD001",
+      "policy": "préventive à âge fixe",
+      "cost_rate": 0.0085,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 81.1311,
+      "threshold": 126.0,
+      "saving_vs_fixed_age": 0.0
+    },
+    {
+      "subset": "FD001",
+      "policy": "RUL prédite (point)",
+      "cost_rate": 0.0055,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 11.5863,
+      "threshold": 11.6,
+      "saving_vs_fixed_age": 0.3527
+    },
+    {
+      "subset": "FD001",
+      "policy": "RUL prédite (quantile 10 %)",
+      "cost_rate": 0.005,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 6.27,
+      "threshold": 4.0,
+      "saving_vs_fixed_age": 0.4104
+    },
+    {
+      "subset": "FD001",
+      "policy": "indicateur de santé (HI)",
+      "cost_rate": 0.0056,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 13.8105,
+      "threshold": 0.196,
+      "saving_vs_fixed_age": 0.3452
+    },
+    {
+      "subset": "FD001",
+      "policy": "oracle (RUL vraie)",
+      "cost_rate": 0.0049,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 1.0,
+      "threshold": 1.0,
+      "saving_vs_fixed_age": 0.4255
+    },
+    {
+      "subset": "FD002",
+      "policy": "corrective (jusqu'à la panne)",
+      "cost_rate": 0.0387,
+      "failure_rate": 1.0,
+      "mean_wasted_cycles": 0.0,
+      "threshold": NaN,
+      "saving_vs_fixed_age": -3.6661
+    },
+    {
+      "subset": "FD002",
+      "policy": "préventive à âge fixe",
+      "cost_rate": 0.0083,
+      "failure_rate": 0.0077,
+      "mean_wasted_cycles": 80.3788,
+      "threshold": 127.0,
+      "saving_vs_fixed_age": 0.0
+    },
+    {
+      "subset": "FD002",
+      "policy": "RUL prédite (point)",
+      "cost_rate": 0.0053,
+      "failure_rate": 0.0038,
+      "mean_wasted_cycles": 13.954,
+      "threshold": 13.6,
+      "saving_vs_fixed_age": 0.3579
+    },
+    {
+      "subset": "FD002",
+      "policy": "RUL prédite (quantile 10 %)",
+      "cost_rate": 0.0052,
+      "failure_rate": 0.0038,
+      "mean_wasted_cycles": 8.715,
+      "threshold": 5.6,
+      "saving_vs_fixed_age": 0.3749
+    },
+    {
+      "subset": "FD002",
+      "policy": "indicateur de santé (HI)",
+      "cost_rate": 0.0054,
+      "failure_rate": 0.0038,
+      "mean_wasted_cycles": 15.6666,
+      "threshold": 0.216,
+      "saving_vs_fixed_age": 0.3522
+    },
+    {
+      "subset": "FD002",
+      "policy": "oracle (RUL vraie)",
+      "cost_rate": 0.0049,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 1.0,
+      "threshold": 1.0,
+      "saving_vs_fixed_age": 0.4139
+    },
+    {
+      "subset": "FD003",
+      "policy": "corrective (jusqu'à la panne)",
+      "cost_rate": 0.0324,
+      "failure_rate": 1.0,
+      "mean_wasted_cycles": 0.0,
+      "threshold": NaN,
+      "saving_vs_fixed_age": -3.2715
+    },
+    {
+      "subset": "FD003",
+      "policy": "préventive à âge fixe",
+      "cost_rate": 0.0076,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 107.2737,
+      "threshold": 141.0,
+      "saving_vs_fixed_age": 0.0
+    },
+    {
+      "subset": "FD003",
+      "policy": "RUL prédite (point)",
+      "cost_rate": 0.0046,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 13.0937,
+      "threshold": 13.2,
+      "saving_vs_fixed_age": 0.3977
+    },
+    {
+      "subset": "FD003",
+      "policy": "RUL prédite (quantile 10 %)",
+      "cost_rate": 0.0042,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 8.88,
+      "threshold": 6.0,
+      "saving_vs_fixed_age": 0.4462
+    },
+    {
+      "subset": "FD003",
+      "policy": "indicateur de santé (HI)",
+      "cost_rate": 0.0046,
+      "failure_rate": 0.01,
+      "mean_wasted_cycles": 14.08,
+      "threshold": 0.188,
+      "saving_vs_fixed_age": 0.3952
+    },
+    {
+      "subset": "FD003",
+      "policy": "oracle (RUL vraie)",
+      "cost_rate": 0.0041,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 1.0,
+      "threshold": 1.0,
+      "saving_vs_fixed_age": 0.4639
+    },
+    {
+      "subset": "FD004",
+      "policy": "corrective (jusqu'à la panne)",
+      "cost_rate": 0.0325,
+      "failure_rate": 1.0,
+      "mean_wasted_cycles": 0.0,
+      "threshold": NaN,
+      "saving_vs_fixed_age": -2.8446
+    },
+    {
+      "subset": "FD004",
+      "policy": "préventive à âge fixe",
+      "cost_rate": 0.0085,
+      "failure_rate": 0.024,
+      "mean_wasted_cycles": 110.6894,
+      "threshold": 138.0,
+      "saving_vs_fixed_age": 0.0
+    },
+    {
+      "subset": "FD004",
+      "policy": "RUL prédite (point)",
+      "cost_rate": 0.0049,
+      "failure_rate": 0.012,
+      "mean_wasted_cycles": 26.136,
+      "threshold": 25.2,
+      "saving_vs_fixed_age": 0.4183
+    },
+    {
+      "subset": "FD004",
+      "policy": "RUL prédite (quantile 10 %)",
+      "cost_rate": 0.0044,
+      "failure_rate": 0.004,
+      "mean_wasted_cycles": 10.0996,
+      "threshold": 5.6,
+      "saving_vs_fixed_age": 0.4849
+    },
+    {
+      "subset": "FD004",
+      "policy": "indicateur de santé (HI)",
+      "cost_rate": 0.0046,
+      "failure_rate": 0.004,
+      "mean_wasted_cycles": 20.5198,
+      "threshold": 0.252,
+      "saving_vs_fixed_age": 0.4613
+    },
+    {
+      "subset": "FD004",
+      "policy": "oracle (RUL vraie)",
+      "cost_rate": 0.0041,
+      "failure_rate": 0.0,
+      "mean_wasted_cycles": 1.0,
+      "threshold": 1.0,
+      "saving_vs_fixed_age": 0.5175
+    }
+  ],
+  "runtime_s": 3272.5
+}
